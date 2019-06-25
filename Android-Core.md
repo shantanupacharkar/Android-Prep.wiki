@@ -1,5 +1,4 @@
-
-### Android core
+# Android core
 Android is an operating system based on Linux and designed primarily for mobile devices. Android applications can be multitasking and are written in Java, Kotlin or C++.
 
 To prepare for the AAD certification exam, Android developers should:
